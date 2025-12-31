@@ -222,3 +222,26 @@ Caused by: com.mysql.cj.exceptions.CJException: Access denied for user 'root'@'l
 25-12-22.21:42:37.754 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":0.00,"endTime":1733537980000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":false,"isVisible":false,"originalPrice":100.00,"startTime":1733537980000,"targetCount":1}
 25-12-22.21:42:37.764 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
 25-12-22.21:42:37.770 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-12-31.16:27:30.134 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Starting IIndexGroupBuyMarketServiceTest using Java 1.8.0_462 on 王秦 with PID 25900 (started by Administrator in E:\pintuanjiaoyi\group-buy-market\group-buy-market-app)
+25-12-31.16:27:30.135 [main            ] INFO  IIndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-12-31.16:27:31.458 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-31.16:27:31.464 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-31.16:27:31.508 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 24 ms. Found 0 Redis repository interfaces.
+25-12-31.16:27:32.015 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [cn.bugstack.config.RedisClientConfig$$EnhancerBySpringCGLIB$$57b78e1f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.16:27:32.416 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-cn.bugstack.config.RedisClientConfigProperties' of type [cn.bugstack.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.16:27:32.696 [main            ] INFO  Version                - Redisson 3.26.0
+25-12-31.16:27:33.258 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-12-31.16:27:33.275 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-12-31.16:27:33.329 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.16:27:35.719 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-12-31.16:27:35.793 [main            ] INFO  IIndexGroupBuyMarketServiceTest - Started IIndexGroupBuyMarketServiceTest in 6.461 seconds (JVM running for 8.093)
+25-12-31.16:27:36.222 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:wangqin requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"wangqin"}
+25-12-31.16:27:36.257 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-31.16:27:36.576 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-31.16:27:36.638 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:wangqin 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-12-31.16:27:36.638 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:wangqin requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"wangqin"}
+25-12-31.16:27:36.654 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:wangqin requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"wangqin"}
+25-12-31.16:27:36.656 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"wangqin"}
+25-12-31.16:27:36.663 [main            ] INFO  IIndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":90.00,"endTime":1733537980000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":true,"isVisible":true,"originalPrice":100.00,"startTime":1733537980000,"targetCount":1}
+25-12-31.16:27:36.688 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-31.16:27:36.720 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
