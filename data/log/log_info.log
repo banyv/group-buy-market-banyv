@@ -1,0 +1,112 @@
+25-12-31.21:24:31.501 [main            ] INFO  Application            - Starting Application using Java 1.8.0_462 on 王秦 with PID 26368 (E:\pintuanjiaoyi\group-buy-market\group-buy-market-app\target\classes started by Administrator in E:\pintuanjiaoyi\group-buy-market)
+25-12-31.21:24:31.507 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-31.21:24:33.022 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-31.21:24:33.026 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-31.21:24:33.056 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+25-12-31.21:24:33.356 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [cn.bugstack.config.RedisClientConfig$$EnhancerBySpringCGLIB$$31b271e1] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:24:33.443 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-cn.bugstack.config.RedisClientConfigProperties' of type [cn.bugstack.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:24:33.675 [main            ] INFO  Version                - Redisson 3.26.0
+25-12-31.21:24:34.301 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-12-31.21:24:34.316 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-12-31.21:24:34.404 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:24:34.639 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port(s): 8080 (http)
+25-12-31.21:24:34.648 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8080"]
+25-12-31.21:24:34.648 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-31.21:24:34.648 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/9.0.75]
+25-12-31.21:24:34.765 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-31.21:24:34.765 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3198 ms
+25-12-31.21:24:36.779 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-12-31.21:24:36.848 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8080"]
+25-12-31.21:24:36.866 [main            ] INFO  TomcatWebServer        - Tomcat started on port(s): 8080 (http) with context path ''
+25-12-31.21:24:36.921 [main            ] INFO  Application            - Started Application in 6.346 seconds (JVM running for 8.081)
+25-12-31.21:24:37.964 [RMI TCP Connection(3)-192.168.88.1] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-31.21:24:37.964 [RMI TCP Connection(1)-192.168.88.1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-31.21:24:37.964 [RMI TCP Connection(1)-192.168.88.1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-31.21:24:37.967 [RMI TCP Connection(1)-192.168.88.1] INFO  DispatcherServlet      - Completed initialization in 3 ms
+25-12-31.21:24:38.468 [RMI TCP Connection(3)-192.168.88.1] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-31.21:28:21.956 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-31.21:28:21.976 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-12-31.21:28:26.758 [main            ] INFO  Application            - Starting Application using Java 1.8.0_462 on 王秦 with PID 17684 (E:\pintuanjiaoyi\group-buy-market\group-buy-market-app\target\classes started by Administrator in E:\pintuanjiaoyi\group-buy-market)
+25-12-31.21:28:26.761 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-31.21:28:27.685 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-31.21:28:27.687 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-31.21:28:27.712 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+25-12-31.21:28:27.898 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [cn.bugstack.config.RedisClientConfig$$EnhancerBySpringCGLIB$$6c759ed9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:28:27.948 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-cn.bugstack.config.RedisClientConfigProperties' of type [cn.bugstack.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:28:28.072 [main            ] INFO  Version                - Redisson 3.26.0
+25-12-31.21:28:28.601 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-12-31.21:28:28.611 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-12-31.21:28:28.676 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:28:28.855 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port(s): 8080 (http)
+25-12-31.21:28:28.861 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8080"]
+25-12-31.21:28:28.861 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-31.21:28:28.862 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/9.0.75]
+25-12-31.21:28:28.947 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-31.21:28:28.947 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2130 ms
+25-12-31.21:28:29.963 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-12-31.21:28:29.990 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8080"]
+25-12-31.21:28:30.008 [main            ] INFO  TomcatWebServer        - Tomcat started on port(s): 8080 (http) with context path ''
+25-12-31.21:28:30.023 [main            ] INFO  Application            - Started Application in 3.852 seconds (JVM running for 4.948)
+25-12-31.21:28:30.417 [RMI TCP Connection(3)-192.168.88.1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-31.21:28:30.417 [RMI TCP Connection(3)-192.168.88.1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-31.21:28:30.418 [RMI TCP Connection(3)-192.168.88.1] INFO  DispatcherServlet      - Completed initialization in 1 ms
+25-12-31.21:28:30.730 [RMI TCP Connection(4)-192.168.88.1] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-31.21:28:31.060 [RMI TCP Connection(4)-192.168.88.1] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-31.21:32:01.986 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-31.21:32:02.001 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-12-31.21:32:10.136 [main            ] INFO  Application            - Starting Application using Java 1.8.0_462 on 王秦 with PID 10232 (E:\pintuanjiaoyi\group-buy-market\group-buy-market-app\target\classes started by Administrator in E:\pintuanjiaoyi\group-buy-market)
+25-12-31.21:32:10.141 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-31.21:32:11.044 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-31.21:32:11.046 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-31.21:32:11.070 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+25-12-31.21:32:11.265 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [cn.bugstack.config.RedisClientConfig$$EnhancerBySpringCGLIB$$eaf8984c] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:32:11.323 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-cn.bugstack.config.RedisClientConfigProperties' of type [cn.bugstack.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:32:11.448 [main            ] INFO  Version                - Redisson 3.26.0
+25-12-31.21:32:11.972 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-12-31.21:32:11.986 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-12-31.21:32:12.050 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:32:12.232 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port(s): 8080 (http)
+25-12-31.21:32:12.239 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8080"]
+25-12-31.21:32:12.239 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-31.21:32:12.239 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/9.0.75]
+25-12-31.21:32:12.326 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-31.21:32:12.326 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2129 ms
+25-12-31.21:32:13.253 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-12-31.21:32:13.283 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8080"]
+25-12-31.21:32:13.295 [main            ] INFO  TomcatWebServer        - Tomcat started on port(s): 8080 (http) with context path ''
+25-12-31.21:32:13.313 [main            ] INFO  Application            - Started Application in 3.773 seconds (JVM running for 4.792)
+25-12-31.21:32:13.527 [RMI TCP Connection(2)-192.168.88.1] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-31.21:32:13.943 [RMI TCP Connection(2)-192.168.88.1] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-31.21:32:14.294 [RMI TCP Connection(4)-192.168.88.1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-31.21:32:14.294 [RMI TCP Connection(4)-192.168.88.1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-31.21:32:14.296 [RMI TCP Connection(4)-192.168.88.1] INFO  DispatcherServlet      - Completed initialization in 2 ms
+25-12-31.21:32:36.043 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-31.21:32:36.062 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-12-31.21:32:40.963 [main            ] INFO  Application            - Starting Application using Java 1.8.0_462 on 王秦 with PID 22256 (E:\pintuanjiaoyi\group-buy-market\group-buy-market-app\target\classes started by Administrator in E:\pintuanjiaoyi\group-buy-market)
+25-12-31.21:32:40.967 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-31.21:32:42.441 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-12-31.21:32:42.443 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-12-31.21:32:42.473 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+25-12-31.21:32:42.689 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [cn.bugstack.config.RedisClientConfig$$EnhancerBySpringCGLIB$$5eebcb85] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:32:42.751 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-cn.bugstack.config.RedisClientConfigProperties' of type [cn.bugstack.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:32:42.922 [main            ] INFO  Version                - Redisson 3.26.0
+25-12-31.21:32:43.492 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-12-31.21:32:43.504 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-12-31.21:32:43.572 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-12-31.21:32:43.782 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port(s): 8080 (http)
+25-12-31.21:32:43.792 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8080"]
+25-12-31.21:32:43.793 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-31.21:32:43.793 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/9.0.75]
+25-12-31.21:32:43.911 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-31.21:32:43.911 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2853 ms
+25-12-31.21:32:45.144 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-12-31.21:32:45.183 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8080"]
+25-12-31.21:32:45.195 [main            ] INFO  TomcatWebServer        - Tomcat started on port(s): 8080 (http) with context path ''
+25-12-31.21:32:45.214 [main            ] INFO  Application            - Started Application in 4.895 seconds (JVM running for 6.011)
+25-12-31.21:32:46.090 [RMI TCP Connection(2)-192.168.88.1] INFO  [/]                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+25-12-31.21:32:46.091 [RMI TCP Connection(2)-192.168.88.1] INFO  DispatcherServlet      - Initializing Servlet 'dispatcherServlet'
+25-12-31.21:32:46.092 [RMI TCP Connection(2)-192.168.88.1] INFO  DispatcherServlet      - Completed initialization in 1 ms
+25-12-31.21:32:46.443 [RMI TCP Connection(4)-192.168.88.1] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-12-31.21:32:46.912 [RMI TCP Connection(4)-192.168.88.1] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-12-31.21:34:04.858 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-12-31.21:34:04.878 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
