@@ -1,5 +1,3 @@
-说明：这份说明基于我对项目目录、POM、配置、Controller、Domain/Armory、MyBatis Mapper、测试代码，以及现有运行日志的静态阅读；我这次没有重新跑构建或联调，所以少量运行态信息我会明确标注“根据当前代码推断”。
-
 # 1. 项目概述
 - 项目名称：`ai-agent-station-study`，来自根模块 [pom.xml](/e:/xfg-code/ai-agent-station-study/pom.xml)。
 - 核心目标：把“模型、提示词、MCP 工具、记忆、RAG、执行策略”做成可配置组件，在运行时装配成不同角色的 `ChatClient`，再由不同 Agent 策略执行用户任务。
@@ -559,14 +557,3 @@ J. 追问 / 压力面类
 10. 如果把项目继续做大，未来应该如何演进？  
 我会按 4 步演进：统一执行接口和配置校验；计划输出结构化；按 agent 惰性装配并支持热更新；把执行状态、工具调用、检索结果做成可观测可追溯的持久化工作流。
 
-补充的真实问题证据：
-- `flow` 和 `auto` 实现了两个不同包下的 `IExecuteStrategy`，dispatch 只认一个接口类型，这是明显 bug，[AutoAgentExecuteStrategy.java:5](/e:/xfg-code/ai-agent-station-study/ai-agent-station-study-domain/src/main/java/cn/bugstack/ai/domain/agent/service/execute/auto/AutoAgentExecuteStrategy.java#L5) [FlowAgentExecuteStrategy.java:5](/e:/xfg-code/ai-agent-station-study/ai-agent-station-study-domain/src/main/java/cn/bugstack/ai/domain/agent/service/execute/flow/FlowAgentExecuteStrategy.java#L5) [AgentDispatchDispatchService.java:28](/e:/xfg-code/ai-agent-station-study/ai-agent-station-study-domain/src/main/java/cn/bugstack/ai/domain/agent/service/dispatch/AgentDispatchDispatchService.java#L28)。
-- Flow 执行过程中使用了 `dynamicContext.getValue("sessionId")`，但代码里没有任何地方 `setValue("sessionId", ...)`，导致阶段结果可能丢失会话标识，[Step4ExecuteStepsNode.java:155](/e:/xfg-code/ai-agent-station-study/ai-agent-station-study-domain/src/main/java/cn/bugstack/ai/domain/agent/service/execute/flow/step/Step4ExecuteStepsNode.java#L155)。
-- Flow 最终总结无论有无失败都写“所有规划步骤已成功执行完成”，但同一文件里又记录了 `FAILED_WITH_ERROR`，逻辑不一致，[Step4ExecuteStepsNode.java:196](/e:/xfg-code/ai-agent-station-study/ai-agent-station-study-domain/src/main/java/cn/bugstack/ai/domain/agent/service/execute/flow/step/Step4ExecuteStepsNode.java#L196) [Step4ExecuteStepsNode.java:252](/e:/xfg-code/ai-agent-station-study/ai-agent-station-study-domain/src/main/java/cn/bugstack/ai/domain/agent/service/execute/flow/step/Step4ExecuteStepsNode.java#L252)。
-- Flow 计划器硬编码了 MCP 工具描述和本地地址，而不是读取真实运行时工具，[Step2PlanningNode.java:216](/e:/xfg-code/ai-agent-station-study/ai-agent-station-study-domain/src/main/java/cn/bugstack/ai/domain/agent/service/execute/flow/step/Step2PlanningNode.java#L216)。
-- 当前日志已经出现 `No bean named 'ai_client_5101' available`、`ResponseBodyEmitter has already completed`、MCP 传输配置空指针等问题，[log-error-2026-04-05.0.log:1](/e:/xfg-code/ai-agent-station-study/data/log/log-error-2026-04-05.0.log#L1) [log-info-2026-03-27.0.log:484](/e:/xfg-code/ai-agent-station-study/data/log/log-info-2026-03-27.0.log#L484) [log-error-2026-04-05.0.log:105](/e:/xfg-code/ai-agent-station-study/data/log/log-error-2026-04-05.0.log#L105)。
-- 配置和部署文件里存在明文密码/API Key，属于明显安全隐患，[application-dev.yml:18](/e:/xfg-code/ai-agent-station-study/ai-agent-station-study-app/src/main/resources/application-dev.yml#L18) [application-dev.yml:51](/e:/xfg-code/ai-agent-station-study/ai-agent-station-study-app/src/main/resources/application-dev.yml#L51) [docker-compose-app.yml:21](/e:/xfg-code/ai-agent-station-study/docs/dev-ops/docker-compose-app.yml#L21) [docker-compose-grafana-aliyun.yml:40](/e:/xfg-code/ai-agent-station-study/docs/dev-ops/docker-compose-grafana-aliyun.yml#L40)。
-
-如果你要，我下一轮可以继续给你两份东西：
-1. 一版“只保留高频面试表达”的 1 页提纲  
-2. 一版“按模块逐文件带你读”的精简口语稿
