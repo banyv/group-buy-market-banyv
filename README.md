@@ -1,10 +1,4 @@
-# xfg-frame-archetype - DDD 脚手架 - @小傅哥 v2.2
-
-- docker 使用文档：[https://bugstack.cn/md/road-map/docker.html](https://bugstack.cn/md/road-map/docker.html)
-- DDD 教程；
-  - [DDD 概念理论](https://bugstack.cn/md/road-map/ddd-guide-01.html)
-  - [DDD 建模方法](https://bugstack.cn/md/road-map/ddd-guide-02.html)
-  - [DDD 工程模型](https://bugstack.cn/md/road-map/ddd-guide-03.html)
-  - [DDD 架构设计](https://bugstack.cn/md/road-map/ddd.html)
-  - [DDD 建模案例](https://bugstack.cn/md/road-map/ddd-model.html)
-
+为解决研发与运维场景下的重复性工作，独立设计并开发了基于Spring AI的运维智能体。将AI的核心能力（模型、提示词、工具）抽象为可配置的元数据，实现业务逻辑与AI底层能力的解耦。
+RAG知识库建设：基于PGVector构建RAG知识库，支持文档/代码解析、向量化存储与语义检索使Agent能结合项目知识完成代码评审、知识问答与运维辅助分析；在召回评测中，首条命中率达80%，前三条命中率达90%。
+双执行引擎：设计Auto与Flow两类执行模式：Auto模式支持任务分析、执行、监督、总结闭环；Flow模式支持工具分析、任务规划与步骤化执行；适配内容生成并推送到CSDN、监控分析、知识问答等场景。
+AI工具：基于MCP协议封装日志查询、监控指标拉取等外部工具；结合任务调度器实现定时巡检、异常分析与诊断报告生成；构建20条MCP工具路由评测用例，在35个Grafana MCP工具池中工具选择准确率达95%。
